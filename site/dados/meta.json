@@ -1,14 +1,8 @@
 {
- "ultimaAtualizacao": "2026-12-15",
- "proximaAtualizacao": "2026-12-16",
- "novos": [
-  "pci-camara-de-graca-2026",
-  "pci-prefeitura-de-quiterianopolis-2027"
- ],
- "novosDesde": {
-  "pci-camara-de-graca-2026": "2026-12-09",
-  "pci-prefeitura-de-quiterianopolis-2027": "2026-12-09"
- },
- "resumo": "Nos últimos 7 dias entraram 2 concursos: Câmara de Graça, Prefeitura de Quiterianópolis. Terminam nos próximos 7 dias: Prefeitura de Boa Viagem (17/12).",
+ "ultimaAtualizacao": "2026-12-16",
+ "proximaAtualizacao": "2026-12-17",
+ "novos": [],
+ "novosDesde": {},
+ "resumo": "Nenhum concurso novo nos últimos 7 dias. Terminam nos próximos 7 dias: Prefeitura de Boa Viagem (17/12).",
  "fonte": "PCI Concursos"
 }
