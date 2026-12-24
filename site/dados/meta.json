@@ -1,8 +1,12 @@
 {
- "ultimaAtualizacao": "2026-12-23",
- "proximaAtualizacao": "2026-12-24",
- "novos": [],
- "novosDesde": {},
- "resumo": "Nenhum concurso novo nos últimos 7 dias. Terminam nos próximos 7 dias: Câmara de Graça (28/12).",
+ "ultimaAtualizacao": "2026-12-24",
+ "proximaAtualizacao": "2026-12-25",
+ "novos": [
+  "pci-prefeitura-de-solonopole-2027"
+ ],
+ "novosDesde": {
+  "pci-prefeitura-de-solonopole-2027": "2026-12-24"
+ },
+ "resumo": "Nos últimos 7 dias entrou 1 concurso: Prefeitura de Solonópole. Terminam nos próximos 7 dias: Câmara de Graça (28/12).",
  "fonte": "PCI Concursos"
 }
