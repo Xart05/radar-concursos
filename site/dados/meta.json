@@ -1,14 +1,12 @@
 {
- "ultimaAtualizacao": "2026-12-30",
- "proximaAtualizacao": "2026-12-31",
+ "ultimaAtualizacao": "2026-12-31",
+ "proximaAtualizacao": "2027-01-01",
  "novos": [
-  "pci-prefeitura-de-solonopole-2027",
   "pci-prefeitura-de-itaitinga-2027"
  ],
  "novosDesde": {
-  "pci-prefeitura-de-solonopole-2027": "2026-12-24",
   "pci-prefeitura-de-itaitinga-2027": "2026-12-25"
  },
- "resumo": "Nos últimos 7 dias entraram 2 concursos: Prefeitura de Solonópole, Prefeitura de Itaitinga. Terminam nos próximos 7 dias: Câmara de Banabuiú (05/01).",
+ "resumo": "Nos últimos 7 dias entrou 1 concurso: Prefeitura de Itaitinga. Terminam nos próximos 7 dias: Câmara de Banabuiú (05/01).",
  "fonte": "PCI Concursos"
 }
